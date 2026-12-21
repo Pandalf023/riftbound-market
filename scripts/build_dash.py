@@ -217,6 +217,8 @@ def main():
     # 4. sealed
     seal = []
     for i in sealed_ids:
+        if re.search(r"\((French|Chinese|German|Italian|Spanish|Japanese|Korean)", names[i]["name"]):
+            continue  # English sealed only: Cardmarket lists other languages as separate products
         s, n = series[i], names[i]
         seal.append({"id": i, "name": n["name"], "category": n["categoryName"].replace("Riftbound ", ""),
                      "price": s[-1][1], "avg30": avg30.get(i), "chg30": chg(s, today, 30), "chg90": chg(s, today, 90),
