@@ -72,9 +72,13 @@ def chain_index(series_by_id, dates, ids):
     for d in dates:
         cur = {i: at_or_before(series_by_id[i], d) for i in ids}
         if prev:
-            common = [i for i in ids if cur[i] and prev[i]]
+            # one-day moves beyond 3x either way are listing glitches on thin cards (e.g. 369k -> 9k EUR): skip them
+            common = [i for i in ids if cur[i] and prev[i] and 1 / 3 <= cur[i] / prev[i] <= 3]
             if common:
-                idx *= sum(cur[i] for i in common) / sum(prev[i] for i in common)
+                # price weights, each capped at 2% of the basket so one rare signed card can't drive the index
+                cap = 0.02 * sum(prev[i] for i in common)
+                w = {i: min(prev[i], cap) for i in common}
+                idx *= sum(w[i] * cur[i] / prev[i] for i in common) / sum(w.values())
         out.append((d, idx))
         prev = cur
     return out
@@ -164,8 +168,11 @@ def main():
     eur = chain_index(series, all_days, priced)
     rows = [{"date": d, "index": round(v, 2), "source": "eur"} for d, v in eur]
     if first_cm and usd:
-        udays = sorted({d for s in usd.values() for d, _ in s if d <= first_cm})
         ids = [i for i in usd if i in set(priced)]
+        # start once 100+ cards have a USD price: earlier days are a few pre-release listings
+        starts = sorted(usd[i][0][0] for i in ids)
+        t0 = starts[min(99, len(starts) - 1)] if starts else first_cm
+        udays = sorted({d for i in ids for d, _ in usd[i] if t0 <= d <= first_cm})
         u = chain_index(usd, udays, ids)
         if u and rows:
             k = rows[0]["index"] / u[-1][1]  # join the USD run to the EUR run on the first EUR day
