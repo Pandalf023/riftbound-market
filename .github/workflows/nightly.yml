@@ -29,6 +29,10 @@ jobs:
       - run: python scripts/snapshot.py
       - if: inputs.backfill
         run: python scripts/backfill_openrift.py
+      - run: python scripts/cardtrader.py
+        continue-on-error: true  # optional English-only check; never blocks the nightly data
+        env:
+          CARDTRADER_TOKEN: ${{ secrets.CARDTRADER_TOKEN }}
       - run: python scripts/build_dash.py
       - name: Commit data
         run: |
