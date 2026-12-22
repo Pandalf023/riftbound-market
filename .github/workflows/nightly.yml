@@ -3,6 +3,7 @@ name: Nightly Cardmarket snapshot
 on:
   schedule:
     - cron: "30 3 * * *"   # Cardmarket publishes around 01:45 UTC
+    - cron: "17 4 * * *"   # backup: GitHub sometimes drops scheduled runs; a same-day rerun only refreshes
   workflow_dispatch:
     inputs:
       backfill:
