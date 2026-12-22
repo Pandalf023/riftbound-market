@@ -66,6 +66,17 @@ def chg(series, end, n):
     return round(b / a - 1, 4) if a and b and series[0][0] <= ago(end, n) else None
 
 
+def despike(series):
+    """Drop one-day spikes that revert next day (thin listings: 40 EUR -> 400 EUR -> 41 EUR)."""
+    out = list(series[:1])
+    for k in range(1, len(series) - 1):
+        a, v, b = out[-1][1], series[k][1], series[k + 1][1]
+        if a > 0 and not (1 / 3 <= v / a <= 3) and 2 / 3 <= b / a <= 1.5:
+            continue
+        out.append(series[k])
+    return out + list(series[-1:]) if len(series) > 1 else out
+
+
 def chain_index(series_by_id, dates, ids):
     """Price-weighted basket, chain-linked: each day's move uses products priced both days."""
     idx, out, prev = 100.0, [], None
@@ -137,10 +148,13 @@ def main():
         anchor = at_or_before(pts, ours[0][0])
         if before and anchor:
             k = ours[0][1] / anchor
-            series[pid] = [(d, round(v * k, 4)) for d, v in before] + ours
+            # history more than 10x today's first price is a stray listing on a thin product (a 657 EUR alt art at 178k)
+            series[pid] = [(d, round(v * k, 4)) for d, v in before if v * k <= 10 * ours[0][1]] + ours
         first_cm = min(first_cm or pts[0][0], pts[0][0])
 
     singles = {i for i in series if names.get(i, {}).get("categoryName", "").endswith("Single")}
+    for i in singles:
+        series[i] = despike(series[i])
     sealed_ids = {i for i in series if i in names and i not in singles}
     priced = [i for i in singles if series[i][-1][1] >= MIN_EUR]
     # cards OpenRift doesn't link: take the set most common in their Cardmarket expansion
@@ -213,6 +227,11 @@ def main():
                       "url": f"https://www.cardmarket.com/en/Riftbound/Products?idProduct={i}"})
     cols = ["id", "name", "number", "set", "set_name", "rarity", "price", "low", "chg7", "chg30", "chg90", "spread", "url"]
     write("cards", sorted(cards, key=lambda r: -r["price"]), cols)
+    # collector versions: daily for the last 90 days, weekly before, to keep the file small
+    top = [r for r in cards if r["rarity"] in ("signature", "overnumbered", "alt art", "showcase") and r["price"] >= MIN_EUR]
+    cut = ago(today, 90)
+    write("top_hist", [{"date": d, "id": r["id"], "price": v} for r in top for d, v in series[r["id"]]
+                       if d >= cut or date.fromisoformat(d).weekday() == 0], ["date", "id", "price"])
 
     # 4. sealed
     seal = []
@@ -277,6 +296,16 @@ def main():
                 eu.append({"id": pid, "name": names[pid]["name"], "set": setc(pid), "cm_eur": p,
                            "tcg_usd": t / 100, "tcg_eur": round(us_eur, 2), "gap": round(us_eur / p - 1, 3)})
     write("eu_us", sorted(eu, key=lambda r: -abs(r["gap"])), ["id", "name", "set", "cm_eur", "tcg_usd", "tcg_eur", "gap"])
+    # TCGplayer cross-check for collector cards, only where today's USD price is within ±50% of Cardmarket
+    # (bigger gaps are mostly a different printing linked by OpenRift); converted at today's ECB rate
+    uh = []
+    if usd_rate:
+        for r in top:
+            u = usd.get(r["id"])
+            if u and abs(u[-1][1] / usd_rate / r["price"] - 1) <= 0.5:
+                uh += [{"date": d, "id": r["id"], "price": round(v / usd_rate, 2)} for d, v in u
+                       if d >= cut or date.fromisoformat(d).weekday() == 0]
+    write("usd_hist", uh, ["date", "id", "price"])
     (OUT / "meta.json").write_text(json.dumps({"date": today, "usd_rate": usd_rate}))
     print(f"{today}: {len(priced)} cards priced, index from {rows[0]['date']}, {len(seal)} sealed, {len(eu)} EU/US pairs")
 
