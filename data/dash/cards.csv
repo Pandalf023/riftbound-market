@@ -94,7 +94,7 @@ id,name,number,set,set_name,rarity,price,low,chg7,chg30,chg90,spread,url
 884236,"Poppy, Keeper of the Hammer",UNL-237*/219,UNL,Unleashed,signature,204.99,179.9,0.3409,-0.5262,-0.6067,0.122,https://www.cardmarket.com/en/Riftbound/Products?idProduct=884236
 922697,"Kai'Sa, Rebel",,RAD,Radiance,non mappata,204.89,190,,,,0.073,https://www.cardmarket.com/en/Riftbound/Products?idProduct=922697
 898174,"Kayle, Justified",VEN-185/166-EN,VEN,Vendetta,overnumbered,202.19,70,0.0,0.0228,-0.3162,0.654,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898174
-898146,"Jayce, Defender of Tomorrow",VEN-194/166-EN,VEN,Vendetta,overnumbered,198.99,89,0.0,-0.1073,-0.226,0.553,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898146
+898146,"Jayce, Defender of Tomorrow",VEN-194/166-EN,VEN,Vendetta,overnumbered,198.99,89,-0.0719,-0.2577,-0.2583,0.553,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898146
 884229,"Diana, Scorn of the Moon",UNL-234/219,UNL,Unleashed,overnumbered,198.76,90,0.0,0.1298,-0.1897,0.547,https://www.cardmarket.com/en/Riftbound/Products?idProduct=884229
 898147,"Mel, Soul's Reflection",VEN-195/166-EN,VEN,Vendetta,overnumbered,193.03,58.48,0.0,-0.1045,-0.4882,0.697,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898147
 898162,"Renekton, Butcher of the Sands",,VEN,Vendetta,non mappata,192.32,180,0.0,-0.1701,-0.2337,0.064,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898162
@@ -399,7 +399,7 @@ id,name,number,set,set_name,rarity,price,low,chg7,chg30,chg90,spread,url
 847155,Kadregrin the Infernal,OGN-038/298,OGN,Origins,epic,6.71,4.91,0.1758,0.8223,0.9837,0.268,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847155
 898181,Mind Rune,VEN-R03a-EN,VEN,Vendetta,alt art,6.7,3,0.0,-0.0616,-0.0987,0.552,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898181
 847428,Divine Judgment,OGN-244/298,OGN,Origins,epic,6.68,0.99,,,,0.852,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847428
-874111,Chaos Rune,SFD-R05b,SFD,Spiritforged,alt art,6.53,3,-0.025,-0.0456,-0.1053,0.541,https://www.cardmarket.com/en/Riftbound/Products?idProduct=874111
+874111,Chaos Rune,SFD-R05b,SFD,Spiritforged,alt art,6.53,3,-0.1753,-0.2,-0.4012,0.541,https://www.cardmarket.com/en/Riftbound/Products?idProduct=874111
 847333,Chaos Rune,OGN-166a/298,OGN,Origins,alt art,6.51,1.94,-0.0137,-0.1392,-0.2099,0.702,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847333
 856106,Stacked Deck,OGN-183/298,OGN,Origins,uncommon,6.48,0.4,,,,0.938,https://www.cardmarket.com/en/Riftbound/Products?idProduct=856106
 847143,"Darius, Trifarian",OGN-027a/298,OGN,Origins,alt art,6.38,1.65,-0.0933,-0.1578,-0.2808,0.741,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847143
@@ -469,7 +469,7 @@ id,name,number,set,set_name,rarity,price,low,chg7,chg30,chg90,spread,url
 847539,"Annie, Dark Child",OGS-017/024,OGS,Proving Grounds,rare,4.54,2.95,0.0,-0.1329,-0.3729,0.35,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847539
 891438,Mind Rune,UNL-R03b-P,UNL,Unleashed,alt art,4.51,2.9,0.0,-0.1235,-0.2656,0.357,https://www.cardmarket.com/en/Riftbound/Products?idProduct=891438
 891437,Calm Rune,UNL-R02b-P,UNL,Unleashed,alt art,4.4,2.49,0.0,-0.0193,-0.1077,0.434,https://www.cardmarket.com/en/Riftbound/Products?idProduct=891437
-871898,Order Rune,SFD-R06a,SFD,Spiritforged,alt art,4.35,1.84,-0.0849,-0.0992,-0.1882,0.577,https://www.cardmarket.com/en/Riftbound/Products?idProduct=871898
+871898,Order Rune,SFD-R06a,SFD,Spiritforged,alt art,4.35,1.84,0.2333,-0.075,-0.5747,0.577,https://www.cardmarket.com/en/Riftbound/Products?idProduct=871898
 885243,Order Rune,UNL-R06a,UNL,Unleashed,alt art,4.31,1.9,0.0,0.003,-0.2295,0.559,https://www.cardmarket.com/en/Riftbound/Products?idProduct=885243
 866810,Bellows Breath,SFD-080/221,SFD,Spiritforged,rare,4.23,1.95,-0.0649,-0.0048,0.0347,0.539,https://www.cardmarket.com/en/Riftbound/Products?idProduct=866810
 847201,"Lee Sin, Ascetic",OGN-078a/298,OGN,Origins,alt art,4.13,1.2,-0.0288,-0.0146,-0.2012,0.709,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847201
@@ -478,7 +478,7 @@ id,name,number,set,set_name,rarity,price,low,chg7,chg30,chg90,spread,url
 866855,Boneshiver,SFD-118/221,SFD,Spiritforged,epic,4.08,1,-0.0255,-0.0629,-0.2966,0.755,https://www.cardmarket.com/en/Riftbound/Products?idProduct=866855
 847279,Body Rune,OGN-126a/298,OGN,Origins,alt art,4.06,0.96,,,,0.764,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847279
 898029,"Ambessa, The Wolf",VEN-084a/166-EN,VEN,Vendetta,alt art,4.02,0.99,,,,0.754,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898029
-900394,Brush // Bird,SGN-T01-P-EN,SGN,Secret Garden,alt art,4,1.95,-0.2414,-0.0274,0.2138,0.512,https://www.cardmarket.com/en/Riftbound/Products?idProduct=900394
+900394,Brush // Bird,SGN-T01-P-EN,SGN,Secret Garden,alt art,4,1.95,-0.0393,-0.0623,-0.4523,0.512,https://www.cardmarket.com/en/Riftbound/Products?idProduct=900394
 847464,Guerilla Warfare,OGN-264/298,OGN,Origins,epic,3.94,1,-0.0098,-0.1012,-0.274,0.746,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847464
 898064,Kharox,VEN-114/166-EN,VEN,Vendetta,epic,3.93,5,0.0,0.1018,0.4959,-0.272,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898064
 884129,"Pyke, Returned",UNL-145a/219,UNL,Unleashed,alt art,3.92,8,0.0,0.8971,2.5132,-1.041,https://www.cardmarket.com/en/Riftbound/Products?idProduct=884129
@@ -489,7 +489,7 @@ id,name,number,set,set_name,rarity,price,low,chg7,chg30,chg90,spread,url
 847448,Icathian Rain,OGN-248/298,OGN,Origins,epic,3.77,1.9,0.0185,0.134,0.268,0.496,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847448
 874110,Body Rune,SFD-R04b,SFD,Spiritforged,alt art,3.77,2.5,-0.0026,0.1206,0.0079,0.337,https://www.cardmarket.com/en/Riftbound/Products?idProduct=874110
 847362,"Nocturne, Horrifying",OGN-194/298,OGN,Origins,rare,3.76,0.02,,,,0.995,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847362
-900395,Brush // Gold,SGN-T04-P-EN,SGN,Secret Garden,alt art,3.74,1.9,1.335,-0.2475,1.3491,0.492,https://www.cardmarket.com/en/Riftbound/Products?idProduct=900395
+900395,Brush // Gold,SGN-T04-P-EN,SGN,Secret Garden,alt art,3.74,1.9,0.0689,-0.108,-0.4449,0.492,https://www.cardmarket.com/en/Riftbound/Products?idProduct=900395
 891436,Fury Rune,UNL-R01b-P,UNL,Unleashed,alt art,3.7,2.28,0.0,-0.1448,-0.1605,0.384,https://www.cardmarket.com/en/Riftbound/Products?idProduct=891436
 866924,Blade of the Ruined King,SFD-178/221,SFD,Spiritforged,epic,3.7,1.2,-0.0158,-0.0547,0.0163,0.676,https://www.cardmarket.com/en/Riftbound/Products?idProduct=866924
 884045,Sprite Fountain,UNL-078/219,UNL,Unleashed,uncommon,3.69,1.5,-0.0264,0.4041,0.4252,0.593,https://www.cardmarket.com/en/Riftbound/Products?idProduct=884045
@@ -500,7 +500,7 @@ id,name,number,set,set_name,rarity,price,low,chg7,chg30,chg90,spread,url
 917294,"Evelynn, Consuming",RAD-090a/167-EN,RAD,Radiance,alt art,3.57,3,-0.0936,-0.2494,,0.16,https://www.cardmarket.com/en/Riftbound/Products?idProduct=917294
 874130,Tibbers,OGS-018/024,OGS,Proving Grounds,epic,3.52,2.49,0.1564,0.1104,0.0074,0.293,https://www.cardmarket.com/en/Riftbound/Products?idProduct=874130
 866850,"Lucian, Merciless",SFD-113a/221,SFD,Spiritforged,alt art,3.52,1,-0.0384,-0.0565,-0.1136,0.716,https://www.cardmarket.com/en/Riftbound/Products?idProduct=866850
-900392,Bird // Gold,SGN-T01-P-EN,SGN,Secret Garden,alt art,3.52,2.79,0.0556,-0.1728,1.1111,0.207,https://www.cardmarket.com/en/Riftbound/Products?idProduct=900392
+900392,Bird // Gold,SGN-T01-P-EN,SGN,Secret Garden,alt art,3.52,2.79,0.0168,0.0,-0.7112,0.207,https://www.cardmarket.com/en/Riftbound/Products?idProduct=900392
 917228,"Ekko, Revolutionary",RAD-021a/167-EN,RAD,Radiance,alt art,3.51,2,-0.1956,-0.3829,,0.43,https://www.cardmarket.com/en/Riftbound/Products?idProduct=917228
 898100,Siphoning Strike,VEN-146/166-EN,VEN,Vendetta,epic,3.5,0.25,,,,0.929,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898100
 856121,Mind Rune,OGN-089b/298,OGN,Origins,alt art,3.49,2,0.0164,0.0909,0.0568,0.427,https://www.cardmarket.com/en/Riftbound/Products?idProduct=856121
@@ -547,7 +547,7 @@ id,name,number,set,set_name,rarity,price,low,chg7,chg30,chg90,spread,url
 856120,Fury Rune,OGN-007b/298,OGN,Origins,alt art,2.96,1.99,-0.0141,0.0295,-0.1,0.328,https://www.cardmarket.com/en/Riftbound/Products?idProduct=856120
 866788,"Ornn, Blacksmith",SFD-058a/221,SFD,Spiritforged,alt art,2.95,0.7,,,,0.763,https://www.cardmarket.com/en/Riftbound/Products?idProduct=866788
 884016,Scuttle Crab,UNL-053/219,UNL,Unleashed,rare,2.95,1.9,0.0,0.0358,0.0898,0.356,https://www.cardmarket.com/en/Riftbound/Products?idProduct=884016
-847398,Salvage,OGN-224/298,OGN,Origins,uncommon,2.94,1,-0.02,-0.0103,0.0303,0.66,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847398
+847398,Salvage,OGN-224/298,OGN,Origins,uncommon,2.94,1,-0.02,0.1588,0.2339,0.66,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847398
 866947,Arcane Shift,SFD-200/221,SFD,Spiritforged,epic,2.9,0.19,,,,0.934,https://www.cardmarket.com/en/Riftbound/Products?idProduct=866947
 847456,Fox-Fire,OGN-256/298,OGN,Origins,epic,2.89,0.95,,,,0.671,https://www.cardmarket.com/en/Riftbound/Products?idProduct=847456
 871893,Fury Rune,SFD-R01a,SFD,Spiritforged,alt art,2.82,1.2,-0.0896,-0.1498,-0.2538,0.574,https://www.cardmarket.com/en/Riftbound/Products?idProduct=871893
@@ -1243,7 +1243,7 @@ id,name,number,set,set_name,rarity,price,low,chg7,chg30,chg90,spread,url
 898111,Dragon Roost,VEN-157/166-EN,VEN,Vendetta,uncommon,0.1,0.02,,,,0.8,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898111
 898117,Risen Altar,VEN-163/166-EN,VEN,Vendetta,uncommon,0.1,0.02,,,,0.8,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898117
 898120,Threshold of the Gray,VEN-166/166-EN,VEN,Vendetta,uncommon,0.1,0.02,,,,0.8,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898120
-898166,"Jayce, Defender of Tomorrow",VEN-194*/166-EN,VEN,Vendetta,signature,0.1,320,0.0,0.0,0.2136,-3199.0,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898166
+898166,"Jayce, Defender of Tomorrow",VEN-194*/166-EN,VEN,Vendetta,signature,0.1,320,-0.0859,-0.3193,-0.6596,-3199.0,https://www.cardmarket.com/en/Riftbound/Products?idProduct=898166
 874144,Frostcoat Cub,SFD-067/221,SFD,Spiritforged,common,0.1,0.02,,,,0.8,https://www.cardmarket.com/en/Riftbound/Products?idProduct=874144
 899230,Mech,,VEN,Vendetta,non mappata,0.1,0.02,,,,0.8,https://www.cardmarket.com/en/Riftbound/Products?idProduct=899230
 866729,Gem Jammer,SFD-007/221,SFD,Spiritforged,common,0.1,0.02,,,,0.8,https://www.cardmarket.com/en/Riftbound/Products?idProduct=866729
