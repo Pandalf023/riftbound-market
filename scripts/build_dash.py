@@ -47,6 +47,25 @@ def price(g):
     return v if isinstance(v, (int, float)) and v > 0 else None
 
 
+def finish_avg(g):
+    """Cardmarket average of the finish price() uses. OpenRift's history is this figure, one file per finish."""
+    f = "" if g.get("trend") else "-foil"
+    return g.get(f"avg{f}") or g.get(f"low{f}")
+
+
+def same_finish(cands, day, target):
+    """Of the (points, usd points) histories linked to one product, those for the finish we price.
+
+    OpenRift links normal and foil printings to the same Cardmarket product: keep the histories whose price
+    on our first day is closest to that finish's average.
+    """
+    def gap(c):
+        v = at_or_before(c[0], day)
+        return abs(v - target) if v and target else math.inf
+    best = min(map(gap, cands))
+    return [c for c in cands if gap(c) == best]
+
+
 def ago(d, n):
     return (date.fromisoformat(d) - timedelta(days=n)).isoformat()
 
@@ -119,38 +138,42 @@ def main():
             meta[cm] = {**p, "set": set_slug.get(p["setId"], ""), "number": p["publicCode"]}
 
     # our snapshots: product -> [(date, trend)]
-    series, low, avg30 = {}, {}, {}
+    series, low, avg30, first_row = {}, {}, {}, {}
     for p, d in zip(snaps, snap_days):
         g = gz(p)["guide"]["priceGuides"] if p != snaps[-1] else latest["guide"]["priceGuides"]
         for row in g:
             v = price(row)
             if v:
                 series.setdefault(row["idProduct"], []).append((d, v))
+                first_row.setdefault(row["idProduct"], row)
             if p == snaps[-1]:
                 low[row["idProduct"]] = row.get("low") or row.get("low-foil")
                 avg30[row["idProduct"]] = row.get("avg30") or row.get("avg30-foil")
 
     # OpenRift history, rescaled to meet our first snapshot; USD history for the index's early months
-    usd = {}
+    usd, cands = {}, {}
     first_cm = None
-    for f in ROOT.glob("backfill/openrift/*.json.gz"):
+    for f in sorted(ROOT.glob("backfill/openrift/*.json.gz")):  # fixed order, so runs on the same data agree
         h = gz(f)
         cm = h.get("cardmarket") or {}
-        pid = cm.get("productId")
         pts = [(s["date"], s["market"] / 100) for s in cm.get("snapshots", []) if s.get("market")]
         tcg = [(s["date"], s["market"] / 100) for s in (h.get("tcgplayer") or {}).get("snapshots", []) if s.get("market")]
-        if pid and tcg:
-            usd.setdefault(pid, tcg)
-        if not (pid and pts and pid in series):
-            continue
-        ours = series[pid]
-        before = [x for x in pts if x[0] < ours[0][0]]
-        anchor = at_or_before(pts, ours[0][0])
-        if before and anchor:
-            k = ours[0][1] / anchor
-            # history more than 10x today's first price is a stray listing on a thin product (a 657 EUR alt art at 178k)
-            series[pid] = [(d, round(v * k, 4)) for d, v in before if v * k <= 10 * ours[0][1]] + ours
-        first_cm = min(first_cm or pts[0][0], pts[0][0])
+        if cm.get("productId") in series:
+            cands.setdefault(cm["productId"], []).append((pts, tcg))
+    for pid, cs in cands.items():
+        for pts, tcg in same_finish(cs, series[pid][0][0], finish_avg(first_row[pid])):
+            if tcg:
+                usd.setdefault(pid, tcg)
+            if not pts:
+                continue
+            ours = series[pid]
+            before = [x for x in pts if x[0] < ours[0][0]]
+            anchor = at_or_before(pts, ours[0][0])
+            if before and anchor:
+                k = ours[0][1] / anchor
+                # history more than 10x today's first price is a stray listing on a thin product (a 657 EUR alt art at 178k)
+                series[pid] = [(d, round(v * k, 4)) for d, v in before if v * k <= 10 * ours[0][1]] + ours
+            first_cm = min(first_cm or pts[0][0], pts[0][0])
 
     singles = {i for i in series if names.get(i, {}).get("categoryName", "").endswith("Single")}
     for i in singles:
