@@ -60,13 +60,13 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 897893,"Sett, Brawler",VEN,23.73,6.42,6.0,-0.747
 874111,Chaos Rune,SFD,6.53,12.17,11.38,0.743
 847143,"Darius, Trifarian",OGN,6.38,1.76,1.65,-0.742
-847319,Sabotage,OGN,10.75,3.03,2.83,-0.736
 900390,"Ivern, Green Father",SGN,18.99,35.26,32.97,0.736
+847319,Sabotage,OGN,10.75,3.03,2.83,-0.736
 847328,Seal of Strength,OGN,11.38,3.28,3.07,-0.731
 884212,Pouty Poro,UNL,50.33,92.95,86.91,0.727
 904080,"Seraphine, Not Alone",T1S,3038.32,897.36,839.05,-0.724
-904077,"Miss Fortune, Buccaneer",T1S,3950.91,1201.66,1123.57,-0.716
 847270,"Teemo, Strategist",OGN,9.24,2.81,2.63,-0.716
+904077,"Miss Fortune, Buccaneer",T1S,3950.91,1201.66,1123.57,-0.716
 866973,Seal of Focus,SFD,22.98,42.16,39.42,0.715
 884216,Mystic Poro,UNL,46.66,85.48,79.93,0.713
 866893,Last Rites,SFD,40.1,12.41,11.6,-0.711
@@ -80,10 +80,10 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 898110,Lightning Rush,VEN,20.96,7.01,6.55,-0.687
 866888,Downwell,SFD,10.02,3.37,3.15,-0.686
 847265,"Ahri, Inquisitive",OGN,16.41,5.57,5.21,-0.683
-847374,Seal of Discord,OGN,33.78,11.48,10.73,-0.682
 847435,Seal of Unity,OGN,18.81,6.4,5.98,-0.682
-847366,"Teemo, Scout",OGN,11.47,3.93,3.67,-0.68
+847374,Seal of Discord,OGN,33.78,11.48,10.73,-0.682
 898167,"Mel, Soul's Reflection",VEN,497.26,893.29,835.24,0.68
+847366,"Teemo, Scout",OGN,11.47,3.93,3.67,-0.68
 898140,"Mel, Defiant Soul",VEN,89.99,30.93,28.92,-0.679
 884101,"Rengar, Trophy Hunter",UNL,22.48,40.34,37.72,0.678
 898061,"Zed, Without a Sound",VEN,5.27,1.85,1.73,-0.672
@@ -107,8 +107,8 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 898139,"Ambessa, Respected and Feared",VEN,63,25.99,24.3,-0.614
 884176,Thrill of the Hunt,UNL,8.84,3.66,3.42,-0.613
 897884,"Sona, Harmonious",VEN,32.07,13.34,12.47,-0.611
-866879,"Fizz, Trickster",SFD,7.52,3.19,2.98,-0.603
 874135,"Garen, Might of Demacia",OGS,10.9,4.63,4.33,-0.603
+866879,"Fizz, Trickster",SFD,7.52,3.19,2.98,-0.603
 874125,"Master Yi, Honed",OGS,12.99,5.53,5.17,-0.602
 866789,Svellsongur,SFD,17.8,7.58,7.09,-0.602
 917430,Seraphic Wyvern,RAD,5.54,2.37,2.22,-0.6
@@ -155,11 +155,11 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 847503,"Jinx, Loose Cannon",OGN,44.99,70.54,65.96,0.466
 847501,"Volibear, Relentless Storm",OGN,36.21,56.29,52.63,0.454
 855684,"Miss Fortune, Bounty Hunter",OGN,34.59,20.24,18.92,-0.453
-874131,"Master Yi, Wuju Bladesman",OGS,24,37.12,34.71,0.446
 884222,"Lillia, Bashful Bloom",UNL,42.8,66.19,61.89,0.446
+874131,"Master Yi, Wuju Bladesman",OGS,24,37.12,34.71,0.446
 884137,"Vex, Apathetic",UNL,25.51,39.39,36.83,0.444
-874107,Fury Rune,SFD,6.31,9.67,9.04,0.433
 856102,"Teemo, Scout",OGN,822.64,1260.9,1178.96,0.433
+874107,Fury Rune,SFD,6.31,9.67,9.04,0.433
 884226,"Vex, Gloomist",UNL,420,642.62,600.86,0.431
 876871,Svellsongur,SFD,127.61,195.21,182.52,0.43
 897958,"Akali, Deadly Weapon",VEN,11.11,6.79,6.35,-0.429
@@ -169,8 +169,8 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 898170,"Riven, Shattered",VEN,27.76,42.08,39.35,0.417
 884136,"Vex, Apathetic",UNL,14.9,22.56,21.09,0.416
 874128,"Lux, Crownguard",OGS,34.06,21.33,19.94,-0.414
-884221,"Vi, Piltover Enforcer",UNL,97.62,61.54,57.54,-0.411
 866971,"Aphelios, Exalted",SFD,65,40.98,38.32,-0.411
+884221,"Vi, Piltover Enforcer",UNL,97.62,61.54,57.54,-0.411
 847518,"Viktor, Herald of the Arcane",OGN,471.77,709.28,663.19,0.406
 866986,"Soraka, Wanderer",SFD,50,75.12,70.24,0.405
 866989,"Draven, Glorious Executioner",SFD,69.46,44.44,41.55,-0.402
@@ -199,16 +199,16 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 866982,"Yasuo, Windrider",SFD,48.99,34.98,32.71,-0.332
 847145,Falling Star,OGN,10.81,15.38,14.38,0.33
 867008,"Sett, Brawler",SFD,350,497.65,465.31,0.329
-898146,"Jayce, Defender of Tomorrow",VEN,198.99,143.47,134.15,-0.326
 866981,Seal of Discord,SFD,77.68,55.99,52.35,-0.326
+898146,"Jayce, Defender of Tomorrow",VEN,198.99,143.47,134.15,-0.326
 866980,"Yone, Blademaster",SFD,60.75,43.89,41.04,-0.324
 847271,Time Warp,OGN,35.15,49.78,46.55,0.324
 847507,"Ahri, Nine-Tailed Fox",OGN,144,203.32,190.11,0.32
 858987,"Vi, Destructive",OGN,57.48,81.09,75.82,0.319
 866891,"Ezreal, Prodigy",SFD,11.46,8.51,7.96,-0.306
 866983,"Darius, Executioner",SFD,34.95,25.93,24.24,-0.306
-885571,"Pyke, Bloodharbor Ripper",UNL,429.01,598.49,559.6,0.304
 884217,Daring Poro,UNL,130.4,97.07,90.76,-0.304
+885571,"Pyke, Bloodharbor Ripper",UNL,429.01,598.49,559.6,0.304
 865383,The Grand Plaza,OGN,23.25,32.41,30.3,0.303
 917461,"Evelynn, In Control",RAD,12.18,9.24,8.64,-0.291
 890059,"Rengar, Trophy Hunter",UNL,78.1,107.79,100.79,0.29
@@ -224,14 +224,14 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 855694,Buff,OGN,173.73,135.2,126.41,-0.272
 917346,Realm of Death,RAD,7.32,5.73,5.36,-0.268
 865382,Aspirant's Climb,OGN,23.99,32.52,30.41,0.267
-884235,"Poppy, Keeper of the Hammer",UNL,41.38,32.56,30.44,-0.264
 898182,Body Rune,VEN,5.97,4.7,4.39,-0.264
+884235,"Poppy, Keeper of the Hammer",UNL,41.38,32.56,30.44,-0.264
 866786,"Irelia, Fervent",SFD,21.69,29.28,27.38,0.262
 917466,"Seraphine, Not Alone",RAD,9.56,7.56,7.07,-0.261
 884220,"Pyke, Bloodharbor Ripper",UNL,51.3,69.12,64.63,0.26
 884219,"Rengar, Pridestalker",UNL,51.99,69.9,65.36,0.257
-898178,Fury Rune,VEN,7.28,5.81,5.43,-0.254
 847505,"Darius, Hand of Noxus",OGN,34,27.12,25.36,-0.254
+898178,Fury Rune,VEN,7.28,5.81,5.43,-0.254
 855689,"Viktor, Herald of the Arcane",OGN,19.93,16.06,15.02,-0.247
 867004,"Irelia, Fervent",SFD,1334.6,1776.8,1661.34,0.245
 917370,"Ziggs, Hexplosives Expert",RAD,52.43,69.14,64.65,0.233
@@ -253,8 +253,8 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 897881,"Kai'Sa, Survivor",VEN,71.07,60.05,56.15,-0.21
 858989,"Warwick, Hunter",OGN,45,58.08,54.31,0.207
 898138,"Leona, Determined",VEN,69.97,59.68,55.8,-0.202
-862206,"Heimerdinger, Inventor",OGN,298.75,380.55,355.82,0.191
 884190,Moonfall,UNL,16.08,13.92,13.02,-0.191
+862206,"Heimerdinger, Inventor",OGN,298.75,380.55,355.82,0.191
 917459,"Ahri, Confident",RAD,16.07,13.95,13.04,-0.188
 906095,"Kayle, Justified",VEN,28.38,35.99,33.65,0.186
 855693,"Yasuo, Unforgiven",OGN,20,17.42,16.29,-0.186
@@ -268,8 +268,8 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 898168,"Ambessa, Matriarch of War",VEN,233.43,290.44,271.57,0.163
 917618,"K'Sante, Pride of Nazumah",RAD,212.81,264.51,247.32,0.162
 898180,Calm Rune,VEN,5.37,4.86,4.54,-0.154
-874112,Order Rune,SFD,5,6.15,5.75,0.15
 917378,"Aphelios, Exalted",RAD,31.67,38.96,36.43,0.15
+874112,Order Rune,SFD,5,6.15,5.75,0.15
 884172,The Ruination,UNL,14.23,12.98,12.14,-0.147
 884027,Vilemaw,UNL,19.19,17.52,16.38,-0.146
 885239,Calm Rune,UNL,7.17,8.79,8.22,0.146
@@ -285,8 +285,8 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 885568,"Vi, Piltover Enforcer",UNL,694.29,654.19,611.68,-0.119
 866945,Arise!,SFD,20.1,18.96,17.73,-0.118
 898128,"Irelia, Fervent",VEN,91.55,109.24,102.14,0.116
-884214,Plundering Poro,UNL,125,149.09,139.4,0.115
 884165,"Vi, Peacekeeper",UNL,12.95,12.26,11.46,-0.115
+884214,Plundering Poro,UNL,125,149.09,139.4,0.115
 897984,Astral Heron,VEN,25.57,24.22,22.65,-0.114
 874129,"Annie, Dark Child",OGS,24.94,23.69,22.15,-0.112
 866985,Seal of Unity,SFD,36.74,35.03,32.75,-0.109
@@ -297,11 +297,11 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 847522,"Sett, The Boss",OGN,597.63,702.56,656.91,0.099
 884213,Lonely Poro,UNL,149.95,176.06,164.62,0.098
 866996,"Renata Glasc, Chem-Baroness",SFD,31.67,30.54,28.56,-0.098
-917377,"K'Sante, Courageous",RAD,31.66,37.1,34.69,0.096
 898141,"Akali, Rogue Assassin",VEN,312,301.68,282.08,-0.096
+917377,"K'Sante, Courageous",RAD,31.66,37.1,34.69,0.096
 898136,"Illaoi, Prophet of the Great Kraken",VEN,79.99,93.66,87.57,0.095
-898175,"Morgana, Vindictive",VEN,76.04,73.66,68.87,-0.094
 884026,Vilemaw,UNL,15.89,15.4,14.4,-0.094
+898175,"Morgana, Vindictive",VEN,76.04,73.66,68.87,-0.094
 917372,"Orianna, Lady of Clockwork",RAD,52.73,61.59,57.59,0.092
 898129,"Jayce, Man of Progress",VEN,60.43,58.74,54.92,-0.091
 917379,"Ezreal, Dashing",RAD,33.75,39.36,36.8,0.09
@@ -321,8 +321,8 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 847157,"Kai'Sa, Survivor",OGN,47.95,48.66,45.5,-0.051
 917376,"Jarvan IV, Exemplar of Demacia",RAD,32.22,36.0,33.66,0.045
 855683,"Leona, Radiant Dawn",OGN,16.73,17.11,16.0,-0.044
-885570,"Rengar, Pridestalker",UNL,532.55,593.24,554.69,0.042
 867006,"Bard, Mercurial",SFD,473.97,485.52,453.97,-0.042
+885570,"Rengar, Pridestalker",UNL,532.55,593.24,554.69,0.042
 850076,"Ahri, Alluring",OGN,61.29,67.79,63.38,0.034
 847515,"Teemo, Swift Scout",OGN,63.37,69.93,65.39,0.032
 898188,Calm Rune,VEN,6.08,6.7,6.26,0.03
@@ -330,9 +330,9 @@ id,name,set,cm_eur,tcg_usd,tcg_eur,gap
 917410,"Akali, Brash",RAD,10.2,10.6,9.91,-0.028
 858990,"Viktor, Leader",OGN,94.48,103.62,96.89,0.025
 898144,"Nasus, Curator of the Sands",VEN,94.99,103.86,97.11,0.022
-885572,"Jhin, Virtuoso",UNL,599.9,628.36,587.53,-0.021
 847257,Thousand-Tailed Watcher,OGN,14.92,15.62,14.6,-0.021
 847156,"Kai'Sa, Survivor",OGN,46.41,48.58,45.42,-0.021
+885572,"Jhin, Virtuoso",UNL,599.9,628.36,587.53,-0.021
 847155,Kadregrin the Infernal,OGN,6.71,7.3,6.83,0.017
 898183,Chaos Rune,VEN,8.15,8.84,8.27,0.014
 917445,"Ekko, Revolutionary",RAD,37.69,40.71,38.06,0.01
