@@ -42,19 +42,28 @@ def write(name, rows, cols):
         w.writerows(rows)
 
 
+def finish(g):
+    """Suffix of the guide fields to read: "" for normal, "-foil" for foil.
+
+    Foil-only cards still carry a normal trend, left by a few mislabelled sales (a signed Jayce at 0.10 EUR),
+    but no normal average: without that average, the foil is the card on sale.
+    """
+    return "-foil" if g.get("trend-foil") and not (g.get("trend") and g.get("avg")) else ""
+
+
 def price(g):
-    v = g.get("trend") or g.get("trend-foil")  # foil-only rarities have only a foil price
+    v = g.get(f"trend{finish(g)}")
     return v if isinstance(v, (int, float)) and v > 0 else None
 
 
 def finish_avg(g):
     """Cardmarket average of the finish price() uses. OpenRift's history is this figure, one file per finish."""
-    f = "" if g.get("trend") else "-foil"
+    f = finish(g)
     return g.get(f"avg{f}") or g.get(f"low{f}")
 
 
 def same_finish(cands, day, target):
-    """Of the (points, usd points) histories linked to one product, those for the finish we price.
+    """Of the (points, usd points, printing id) histories linked to one product, those for the finish we price.
 
     OpenRift links normal and foil printings to the same Cardmarket product: keep the histories whose price
     on our first day is closest to that finish's average.
@@ -147,11 +156,11 @@ def main():
                 series.setdefault(row["idProduct"], []).append((d, v))
                 first_row.setdefault(row["idProduct"], row)
             if p == snaps[-1]:
-                low[row["idProduct"]] = row.get("low") or row.get("low-foil")
-                avg30[row["idProduct"]] = row.get("avg30") or row.get("avg30-foil")
+                low[row["idProduct"]] = row.get(f"low{finish(row)}")
+                avg30[row["idProduct"]] = row.get(f"avg30{finish(row)}")
 
     # OpenRift history, rescaled to meet our first snapshot; USD history for the index's early months
-    usd, cands = {}, {}
+    usd, cands, pid_of = {}, {}, {}  # pid_of: printings of the finish we price -> product
     first_cm = None
     for f in sorted(ROOT.glob("backfill/openrift/*.json.gz")):  # fixed order, so runs on the same data agree
         h = gz(f)
@@ -159,9 +168,10 @@ def main():
         pts = [(s["date"], s["market"] / 100) for s in cm.get("snapshots", []) if s.get("market")]
         tcg = [(s["date"], s["market"] / 100) for s in (h.get("tcgplayer") or {}).get("snapshots", []) if s.get("market")]
         if cm.get("productId") in series:
-            cands.setdefault(cm["productId"], []).append((pts, tcg))
+            cands.setdefault(cm["productId"], []).append((pts, tcg, f.name[:-8]))
     for pid, cs in cands.items():
-        for pts, tcg in same_finish(cs, series[pid][0][0], finish_avg(first_row[pid])):
+        for pts, tcg, printing in same_finish(cs, series[pid][0][0], finish_avg(first_row[pid])):
+            pid_of[printing] = pid
             if tcg:
                 usd.setdefault(pid, tcg)
             if not pts:
@@ -304,11 +314,6 @@ def main():
     fx = get("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml")
     usd_rate = float(re.search(rb"currency='USD' rate='([\d.]+)'", fx).group(1)) if fx else None
     now = json.loads(get(f"{OPENRIFT}/prices") or b'{"prices":{}}')["prices"]
-    pid_of = {}
-    for f in ROOT.glob("backfill/openrift/*.json.gz"):
-        cm = gz(f).get("cardmarket") or {}
-        if cm.get("productId"):
-            pid_of[f.name[:-8]] = cm["productId"]
     eu = []
     if usd_rate:
         for printing, pid in pid_of.items():
